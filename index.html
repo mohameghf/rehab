@@ -1,0 +1,710 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رحاب 💜 عد تنازلي 5 ديسمبر 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle at 50% 18%, #2a114b 0%, #130726 52%, #070311 100%);
+            color: #f5e9ff;
+            padding: 20px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* خلفية الفضاء والنجوم */
+        #space-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .nebula {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(95px);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.45;
+            animation: driftNebula 16s ease-in-out infinite alternate;
+        }
+
+        .nebula-1 {
+            width: 340px;
+            height: 340px;
+            background: #8b5cf6;
+            top: -90px;
+            right: -80px;
+        }
+
+        .nebula-2 {
+            width: 380px;
+            height: 380px;
+            background: #581c87;
+            bottom: -110px;
+            left: -95px;
+            animation-delay: -7s;
+        }
+
+        @keyframes driftNebula {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(-25px, 28px) scale(1.12); }
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+            background: rgba(24, 11, 45, 0.68);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(192, 132, 252, 0.3);
+            border-radius: 30px;
+            padding: 30px 22px;
+            box-shadow:
+                0 25px 65px rgba(0, 0, 0, 0.78),
+                0 0 38px rgba(139, 92, 246, 0.16),
+                inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            animation: cardEntrance 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        @keyframes cardEntrance {
+            from {
+                opacity: 0;
+                transform: translateY(24px) scale(0.96);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .her-name {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 1.35rem;
+            font-weight: 900;
+            color: #e9d5ff;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.28), rgba(168, 85, 247, 0.18));
+            border: 1px solid rgba(192, 132, 252, 0.45);
+            padding: 5px 20px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            box-shadow: 0 0 22px rgba(168, 85, 247, 0.28);
+            animation: floatBadge 3.5s ease-in-out infinite;
+        }
+
+        @keyframes floatBadge {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-4px); }
+        }
+
+        .title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 4px;
+            text-shadow: 0 2px 16px rgba(192, 132, 252, 0.25);
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            color: #d8b4fe;
+            margin-bottom: 24px;
+            letter-spacing: 0.3px;
+        }
+
+        .circle-wrapper {
+            position: relative;
+            width: 268px;
+            height: 268px;
+            margin: 0 auto 26px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .orbit-glow {
+            position: absolute;
+            inset: 8px;
+            border-radius: 50%;
+            border: 1px dashed rgba(192, 132, 252, 0.28);
+            animation: spinSlow 24s linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .progress-ring {
+            transform: rotate(-90deg);
+            position: relative;
+            z-index: 2;
+        }
+
+        .progress-ring__bg {
+            fill: transparent;
+            stroke: rgba(216, 180, 254, 0.12);
+            stroke-width: 14;
+        }
+
+        .progress-ring__fill {
+            fill: transparent;
+            stroke: url(#purpleGrad);
+            stroke-width: 14;
+            stroke-linecap: round;
+            transition: stroke-dashoffset 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+            filter: drop-shadow(0 0 14px rgba(168, 85, 247, 0.85));
+        }
+
+        .circle-content {
+            position: absolute;
+            z-index: 3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .age-number {
+            font-size: 4.5rem;
+            font-weight: 900;
+            line-height: 1;
+            transition: all 0.5s ease;
+        }
+
+        .percent-label {
+            margin-top: 8px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #e9d5ff;
+        }
+
+        .countdown-boxes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .box {
+            background: rgba(139, 92, 246, 0.09);
+            border: 1px solid rgba(192, 132, 252, 0.28);
+            border-radius: 18px;
+            padding: 13px 6px;
+            transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+        }
+
+        .box:hover {
+            transform: translateY(-3px);
+            border-color: rgba(216, 180, 254, 0.58);
+            background: rgba(139, 92, 246, 0.16);
+        }
+
+        .box span {
+            display: block;
+            font-size: 1.38rem;
+            font-weight: 800;
+            color: #c084fc;
+            text-shadow: 0 0 12px rgba(168, 85, 247, 0.45);
+        }
+
+        .box small {
+            font-size: 0.78rem;
+            color: #e9d5ff;
+        }
+
+        /* رسالة مقفولة لا تُفتح إلا عند انتهاء الوقت */
+        .locked-message-box {
+            background: rgba(88, 28, 135, 0.2);
+            border: 1px dashed rgba(192, 132, 252, 0.35);
+            border-radius: 20px;
+            padding: 15px 14px;
+            margin-bottom: 18px;
+        }
+
+        .locked-badge {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #d8b4fe;
+            margin-bottom: 5px;
+        }
+
+        .locked-text {
+            font-size: 0.84rem;
+            color: #c4b5fd;
+            line-height: 1.5;
+        }
+
+        .actions {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .notify-btn {
+            width: 100%;
+            max-width: 310px;
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.35), rgba(168, 85, 247, 0.28));
+            color: #ffffff;
+            border: 1px solid rgba(192, 132, 252, 0.48);
+            padding: 12px 20px;
+            border-radius: 999px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.25s ease;
+            box-shadow: 0 8px 24px rgba(124, 58, 237, 0.25);
+        }
+
+        .notify-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 28px rgba(168, 85, 247, 0.4);
+        }
+
+        .notify-btn:active {
+            transform: scale(0.98);
+        }
+
+        .alert-status {
+            font-size: 0.82rem;
+            color: #d8b4fe;
+            min-height: 20px;
+        }
+
+        /* بانر تنبيه داخلي أنيق بدون رسائل خطأ مزعجة */
+        .in-app-toast {
+            position: fixed;
+            top: 18px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-140%);
+            z-index: 30;
+            width: calc(100% - 32px);
+            max-width: 420px;
+            background: rgba(28, 12, 54, 0.95);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(192, 132, 252, 0.55);
+            border-radius: 18px;
+            padding: 14px 16px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+            text-align: right;
+        }
+
+        .in-app-toast.show {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .in-app-toast strong {
+            display: block;
+            color: #e9d5ff;
+            font-size: 0.95rem;
+            margin-bottom: 4px;
+        }
+
+        .in-app-toast p {
+            color: #f3e8ff;
+            font-size: 0.84rem;
+            line-height: 1.5;
+        }
+
+        /* الرسالة الكاملة التي تُفتح فقط عند انتهاء العداد */
+        .celebration-box {
+            background: rgba(139, 92, 246, 0.18);
+            border: 1px solid rgba(192, 132, 252, 0.55);
+            border-radius: 22px;
+            padding: 20px 16px;
+            animation: popIn 0.6s ease;
+        }
+
+        .celebration-box h2 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #f3e8ff;
+            margin-bottom: 10px;
+        }
+
+        .celebration-box p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: #ede9fe;
+            margin-bottom: 14px;
+        }
+
+        .music-toggle-btn {
+            background: linear-gradient(135deg, #7c3aed, #a855f7);
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(194, 39, 168, 0.45);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        @keyframes popIn {
+            from {
+                opacity: 0;
+                transform: scale(0.94);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- خانة الأغنية الفاضية: حط رابط الأغنية أو اسم ملفها داخل src="" لما تحب بعدين -->
+    <audio id="birthday-song" src="" preload="auto"></audio>
+
+    <!-- سحب بنفسجية فضائية + كانفاس النجوم المتحركة -->
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <canvas id="space-canvas"></canvas>
+
+    <!-- تنبيه داخلي أنيق بدون رسائل خطأ مزعجة -->
+    <div class="in-app-toast" id="in-app-toast">
+        <strong id="toast-title">✨ تنبيه مفعل</strong>
+        <p id="toast-body">هيوصلك تنبيه داخل التطبيق واهتزاز أول ما العداد يوصل لـ 5 ديسمبر  يا بطتى 2026.</p>
+    </div>
+
+    <div class="container">
+        <p class="her-name">ريحاب </p>
+        <h1 class="title">العد التنازلي ليومك 💜</h1>
+        <p class="subtitle">5 ديسمبر 2026</p>
+
+        <div class="circle-wrapper">
+            <div class="orbit-glow"></div>
+            <svg class="progress-ring" width="268" height="268">
+                <defs>
+                    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#7c3aed" />
+                        <stop offset="55%" stop-color="#a855f7" />
+                        <stop offset="100%" stop-color="#e879f9" />
+                    </linearGradient>
+                </defs>
+                <circle class="progress-ring__bg" cx="134" cy="134" r="116" />
+                <circle class="progress-ring__fill" id="progress-circle" cx="134" cy="134" r="116" />
+            </svg>
+
+            <div class="circle-content">
+                <span class="age-number" id="age-number">20</span>
+                <span class="percent-label" id="percent-label">0%</span>
+            </div>
+        </div>
+
+        <div class="countdown-boxes" id="countdown-boxes">
+            <div class="box">
+                <span id="days">00</span>
+                <small>يوم</small>
+            </div>
+            <div class="box">
+                <span id="hours">00</span>
+                <small>ساعة</small>
+            </div>
+            <div class="box">
+                <span id="minutes">00</span>
+                <small>دقيقة</small>
+            </div>
+            <div class="box">
+                <span id="seconds">00</span>
+                <small>ثانية</small>
+            </div>
+        </div>
+
+        <!-- الرسالة مقفولة ومش بتتفتح غير لما الوقت يخلص -->
+        <div class="locked-message-box" id="locked-message-box">
+            <div class="locked-badge">🔒 الرسالة مقفولة حتى انتهاء الوقت</div>
+            <p class="locked-text">مش هتتفتح غير لما العداد يوصل للصفر يا روحى في 5 ديسمبر 2026.</p>
+        </div>
+
+        <div class="actions" id="actions-box">
+            <button class="notify-btn" id="notify-btn" onclick="activateAlertSystem()">تفعيل تنبيه الفون ليوم 5/12 🔔</button>
+            <div class="alert-status" id="alert-status"></div>
+        </div>
+
+        <!-- الرسالة بتظهر أوتوماتيك فقط لما distance <= 0 -->
+        <div class="celebration-box hidden" id="celebration-box">
+            <h2>كل سنة وأنتِ طيبة يا رحاب 💜✨</h2>
+            <p id="secret-birthday-message">أجمل يوم وصل.. 5 ديسمبر بقى هنا علشان يبدأ سنة جديدة مليانة فرحة وضحكة وراحة بال ليكي يا أغلى الناس 💜✨</p>
+            <button class="music-toggle-btn" onclick="toggleSong()">تشغيل / إيقاف الأغنية 🎵</button>
+        </div>
+    </div>
+
+    <script>
+        const startDate = new Date("2026-11-19T00:00:00").getTime();
+        const targetDate = new Date("2026-12-05T00:00:00").getTime();
+        const targetNumber = 20;
+
+        const circle = document.getElementById('progress-circle');
+        const ageNumberEl = document.getElementById('age-number');
+        const song = document.getElementById('birthday-song');
+        const toastEl = document.getElementById('in-app-toast');
+        const alertStatusEl = document.getElementById('alert-status');
+
+        const radius = circle.r.baseVal.value;
+        const circumference = radius * 2 * Math.PI;
+
+        circle.style.strokeDasharray = `${circumference} ${circumference}`;
+        circle.style.strokeDashoffset = circumference;
+        ageNumberEl.textContent = targetNumber;
+
+        let celebrationTriggered = false;
+        let toastTimeout = null;
+
+        function showInAppToast(title, body) {
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-body').textContent = body;
+            toastEl.classList.add('show');
+
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toastEl.classList.remove('show');
+            }, 4200);
+        }
+
+        function triggerVibration(pattern = [250, 120, 250]) {
+            try {
+                if ("vibrate" in navigator) {
+                    navigator.vibrate(pattern);
+                }
+            } catch (e) {}
+        }
+
+        function activateAlertSystem() {
+            triggerVibration([180, 90, 180]);
+            document.getElementById('notify-btn').textContent = "التنبيه مفعّل ليوم 5/12 ✅";
+            alertStatusEl.textContent = "هيتم تنبيهك داخل التطبيق واهتزاز الفون في الموعد 💜";
+
+            showInAppToast(
+                "تم تفعيل التنبيه بنجاح 🔔",
+                "مضبوط على 5 ديسمبر 2026.. أول ما العداد يخلص الرسالة هتتفتح تلقائياً."
+            );
+
+            if ("Notification" in window && Notification.permission === "default") {
+                Notification.requestPermission().catch(() => {});
+            }
+        }
+
+        function hasSongSource() {
+            const currentSrc = (song.getAttribute('src') || '').trim();
+            return currentSrc.length > 0;
+        }
+
+        function playSongSafely() {
+            if (!hasSongSource()) return;
+            song.play().catch(() => {});
+        }
+
+        function toggleSong() {
+            if (!hasSongSource()) {
+                showInAppToast("خانة الأغنية فاضية 🎵", "حط رابط أو اسم ملف الأغنية داخل src في الكود لما تحب.");
+                return;
+            }
+            if (song.paused) {
+                song.play().catch(() => {
+                    showInAppToast("تعذر التشغيل", "تأكد من صحة رابط الأغنية أو أن السيرفر يسمح بالتشغيل المباشر.");
+                });
+            } else {
+                song.pause();
+            }
+        }
+
+        function updateFillVisuals(percent) {
+            const clamped = Math.max(0, Math.min(100, percent));
+            const offset = circumference - (clamped / 100) * circumference;
+            circle.style.strokeDashoffset = offset;
+
+            document.getElementById('percent-label').textContent = `${Math.floor(clamped)}% مكتمل`;
+
+            ageNumberEl.style.backgroundImage = `linear-gradient(to top, #7c3aed 0%, #d8b4fe ${clamped}%, rgba(216,180,254,0.16) ${clamped}%, rgba(216,180,254,0.16) 100%)`;
+            ageNumberEl.style.webkitBackgroundClip = "text";
+            ageNumberEl.style.webkitTextFillColor = "transparent";
+            ageNumberEl.style.filter = `drop-shadow(0 0 ${Math.round(clamped * 0.25)}px rgba(168, 85, 247, 0.85))`;
+        }
+
+        function unlockCelebration() {
+            updateFillVisuals(100);
+            document.getElementById('percent-label').textContent = "100% — وصلنا لـ 5/12 💜";
+            document.getElementById('countdown-boxes').classList.add('hidden');
+            document.getElementById('locked-message-box').classList.add('hidden');
+            document.getElementById('actions-box').classList.add('hidden');
+            document.getElementById('celebration-box').classList.remove('hidden');
+
+            if (!celebrationTriggered) {
+                celebrationTriggered = true;
+                triggerVibration([450, 200, 450, 200, 700]);
+                showInAppToast(
+                    "💜 حان وقت عيد ميلاد رحاب!",
+                    "الوقت خلص في 5 ديسمبر 2026 والرسالة اتفتحت دلوقتي ✨"
+                );
+
+                if ("Notification" in window && Notification.permission === "granted") {
+                    try {
+                        new Notification("💜 حان وقت عيد ميلاد رحاب!", {
+                            body: "العداد خلص والرسالة اتفتحت دلوقتي ✨"
+                        });
+                    } catch (e) {}
+                }
+
+                playSongSafely();
+            }
+        }
+
+        function updateCountdown() {
+            const now = Date.now();
+            const distance = targetDate - now;
+
+            if (distance <= 0) {
+                unlockCelebration();
+                return;
+            }
+
+            // ضمان بقاء الرسالة مقفولة طالما الوقت لم ينتهِ
+            document.getElementById('celebration-box').classList.add('hidden');
+            document.getElementById('locked-message-box').classList.remove('hidden');
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('days').textContent = String(days).padStart(2, '0');
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+
+            const totalDuration = targetDate - startDate;
+            const elapsed = now - startDate;
+            const percent = (elapsed / totalDuration) * 100;
+
+            updateFillVisuals(percent);
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        /* محرك الفضاء والنجوم والشُهب المتحركة */
+        const canvas = document.getElementById('space-canvas');
+        const ctx = canvas.getContext('2d');
+        let stars = [];
+        let shootingStars = [];
+
+        function resizeSpace() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            const count = Math.min(160, Math.floor((canvas.width * canvas.height) / 6200));
+            stars = Array.from({ length: count }, () => ({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                r: Math.random() * 1.9 + 0.4,
+                vx: (Math.random() - 0.5) * 0.25,
+                vy: Math.random() * 0.35 + 0.08,
+                twinkleSpeed: Math.random() * 0.03 + 0.01,
+                phase: Math.random() * Math.PI * 2,
+                purpleTint: Math.random() > 0.65
+            }));
+        }
+
+        function spawnShootingStar() {
+            shootingStars.push({
+                x: Math.random() * canvas.width * 0.8 + canvas.width * 0.1,
+                y: Math.random() * canvas.height * 0.35,
+                len: Math.random() * 80 + 50,
+                vx: -(Math.random() * 5 + 5),
+                vy: Math.random() * 3.5 + 2.5,
+                alpha: 1
+            });
+        }
+
+        function renderSpace() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            for (const s of stars) {
+                s.x += s.vx;
+                s.y += s.vy;
+                s.phase += s.twinkleSpeed;
+
+                if (s.y > canvas.height + 5) {
+                    s.y = -5;
+                    s.x = Math.random() * canvas.width;
+                }
+                if (s.x < -5) s.x = canvas.width + 5;
+                if (s.x > canvas.width + 5) s.x = -5;
+
+                const opacity = 0.35 + 0.65 * Math.abs(Math.sin(s.phase));
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.fillStyle = s.purpleTint
+                    ? `rgba(216, 180, 254, ${opacity.toFixed(2)})`
+                    : `rgba(255, 255, 255, ${opacity.toFixed(2)})`;
+                ctx.fill();
+            }
+
+            if (Math.random() < 0.006 && shootingStars.length < 2) {
+                spawnShootingStar();
+            }
+
+            for (let i = shootingStars.length - 1; i >= 0; i--) {
+                const st = shootingStars[i];
+                const grad = ctx.createLinearGradient(st.x, st.y, st.x - st.vx * 8, st.y - st.vy * 8);
+                grad.addColorStop(0, `rgba(216, 180, 254, ${st.alpha})`);
+                grad.addColorStop(1, "rgba(216, 180, 254, 0)");
+
+                ctx.strokeStyle = grad;
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(st.x, st.y);
+                ctx.lineTo(st.x - st.vx * 7, st.y - st.vy * 7);
+                ctx.stroke();
+
+                st.x += st.vx;
+                st.y += st.vy;
+                st.alpha -= 0.02;
+
+                if (st.alpha <= 0 || st.x < 0 || st.y > canvas.height) {
+                    shootingStars.splice(i, 1);
+                }
+            }
+
+            requestAnimationFrame(renderSpace);
+        }
+
+        window.addEventListener('resize', resizeSpace);
+        resizeSpace();
+        renderSpace();
+    </script>
+</body>
+</html>
